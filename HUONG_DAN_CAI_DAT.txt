@@ -1,0 +1,89 @@
+﻿HƯỚNG DẪN CÀI ĐẶT VÀ CHƠI VÕ TÂM OFFLINE
+============================================================
+HƯỚNG DẪN NHANH
+BƯỚC 1: giải nén vào thư mục (thư mục ko có dấu , vd:volam chứ ko phải võ lâm)
+BƯỚC 2: bấm file chinhduongdan 
+BƯỚC 3: bấm file volam-offline -> copy mã dán gửi cho mình
+chạy game khi nó hỏi yêu cầu gì phải đồng ý allow tất cả ko bấm NO 
+thêm thư mục game vào danh sách loại trừ của Windows Defender:			
+Windows Security > Virus & threat protection > Manage settings > Exclusions > Add an exclusion > Folder > chọn thư mục game.
+--------------------------------------
+Cách fix game nếu lỗi kết nối thất bại
+-Thoát game, tắt server và launcher.
+-Nhấn Windows + R, nhập intl.cpl rồi nhấn Enter.
+-Cửa sổ Region hiện ra, chọn tab Administrative.
+-Bấm Change system locale… trong phần Language for non-Unicode programs.
+-Chụp ảnh cửa sổ này trước khi thay đổi, để biết thiết lập ban đầu.
+-Chọn English (United States) tại Current system locale.
+-Nếu ô “Beta: Use Unicode UTF-8 for worldwide language support” đang được tích thì bỏ tích.
+-Bấm OK và khởi động lại máy tính.
+-Mở launcher, bật server rồi thử đăng nhập lại
+-----------------------
+1. GIẢI NÉN GAME
+   - Giải nén toàn bộ gói game vào một thư mục trên Windows.
+     Ví dụ: D:\VLOFFLINE
+   - Không chạy launcher trực tiếp bên trong file ZIP/RAR.
+   - Giữ đủ bốn thư mục: Client, Server, Config, BotManager.
+
+2. CHỈNH ĐƯỜNG DẪN
+   - Đóng game và server trước khi thực hiện.
+   - Mở ChinhDuongDan.cmd trong thư mục vừa giải nén.
+   - Đợi thông báo cập nhật đường dẫn thành công rồi đóng cửa sổ.
+   - Làm lại bước này mỗi khi đổi tên hoặc di chuyển thư mục game.
+
+3. ĐỒNG Ý CẤP QUYỀN KHI WINDOWS HỎI
+   - Khi mở launcher hoặc bật server, nếu Windows hiện cửa sổ
+     “User Account Control” hỏi cho phép ứng dụng thay đổi máy,
+     kiểm tra ứng dụng vừa mở rồi chọn “Yes” / “Có” nếu bạn tin
+     tưởng nguồn game và đồng ý với thao tác đó.
+   - Nếu dùng tài khoản Windows thường, có thể cần người quản trị
+     máy nhập mật khẩu để cấp quyền.
+   - Nếu Windows Firewall hỏi quyền kết nối cho server, chỉ cho phép
+     mạng riêng (Private networks) khi chơi trong mạng tin cậy;
+     không cần chọn mạng công cộng để chơi offline trên máy.
+   - Nếu có yêu cầu quyền từ PowerShell để tối ưu khởi động, cần biết
+     tính năng này có thể thêm ngoại lệ Microsoft Defender cho game.
+     Đây là quyền tùy chọn; có thể từ chối nếu không muốn áp dụng.
+   - Không phải máy nào cũng hiện đủ các thông báo trên. Nếu không
+     có thông báo thì tiếp tục bước kế tiếp, không cần tắt bảo vệ máy.
+
+4. KÍCH HOẠT KEY CHO MÁY NHẬN
+   - Mở VoLam-Offline.exe ở thư mục game vừa giải nén.
+   - Nếu hiện cửa sổ kích hoạt, bấm “Sao chép mã máy”.
+   - Gửi mã máy cho https://www.facebook.com/votam226 để nhận key miễn phí.
+   - Bấm “Chọn file key”, chọn file .license được cấp rồi bấm
+     “Kích hoạt”. Hoặc dán toàn bộ nội dung key vào ô và kích hoạt.
+   - Key phải được cấp đúng cho máy đang chơi. Key đi kèm từ máy
+     người chia sẻ có thể không dùng được trên máy của bạn.
+   - Không sửa nội dung file key.
+
+5. TẠO TÀI KHOẢN VÀ VÀO GAME
+   - Trong launcher, mở “Quản Lý Tài Khoản” để tạo tài khoản mới,
+     hoặc dùng tài khoản đã có trong bản game.
+   - Bấm “Bật Server”, chờ nạp xong và thông báo server sẵn sàng.
+   - Bấm “Vào Game”, đăng nhập và tạo/chọn nhân vật để chơi.
+   - Nếu muốn chơi cùng bot, dùng chức năng bật bot và chọn số
+     lượng trên launcher. Không cần mở chương trình quản lý bot riêng.
+
+6. THOÁT GAME VÀ LƯU DỮ LIỆU
+   - Thoát nhân vật và đóng cửa sổ game.
+   - Dùng chức năng tắt server trong launcher; chờ lưu và dừng xong.
+   - Không tắt cưỡng bức tiến trình khi đang lưu nhân vật.
+   - Muốn sao lưu: tắt server xong rồi copy toàn bộ thư mục game.
+
+7. KHI GẶP LỖI
+   - Báo không tìm thấy file/đường dẫn: giải nén đủ bộ, chạy lại
+     ChinhDuongDan.cmd rồi mở launcher tại chính thư mục đó.
+   - Báo key sai máy/hết hạn: sao chép mã máy và gửi người cấp key.
+   - Server không khởi động: đóng các bản server khác đang chạy;
+     xem Logs\launcher.log nếu có và gửi nội dung lỗi cho người hỗ trợ.
+   - Không mở Game.exe trực tiếp để bỏ qua bước bật server.
+
+LƯU Ý
+   - Không chạy đồng thời server của hai bản game trên cùng máy.
+   - Không dùng shortcut còn trỏ về thư mục game cũ.
+   - Không xóa dữ liệu trong Server hoặc BotManager.
+   - Bản chia sẻ có sẵn dữ liệu tài khoản, nhân vật và bot hiện tại.
+     Không bấm “Reset toàn bộ server” nếu muốn giữ dữ liệu này.
+   - BG.png và icon.png là file ẩn của launcher, không cần di chuyển.
+   - Không cần chép công cụ tạo key hoặc khóa ký riêng vào gói game.

@@ -1,0 +1,227 @@
+﻿VÕ LÂM OFFLINE MOD BY VÕ TÂM
+HƯỚNG DẪN CÁC HOẠT ĐỘNG TRONG GAME
+
+
+1. BẮT ĐẦU VÀ XEM THÔNG TIN TRONG GAME
+- Mở launcher, bật server và đợi trạng thái sẵn sàng rồi vào game.
+- Dùng Cẩm nang tân thủ, chọn “Lịch hoạt động và sự kiện” để xem lịch,
+  nơi tham gia và hướng dẫn ngay trong game.
+- Hoạt động tính theo đồng hồ Windows của máy chạy server. Server phải
+  đang hoạt động khi tới giờ. Nếu chủ máy chỉnh lịch, ưu tiên thông báo
+  và hướng dẫn NPC trong game.
+- Chuẩn bị tiền trong hành trang, thuốc, độ bền trang bị và chỗ trống
+  trước khi đi hoạt động. Mỗi NPC sẽ kiểm tra điều kiện tham gia riêng.
+- Không nhầm mục “Tính năng thử nghiệm” trong Cẩm nang với hoạt động
+  thường ngày. Mục thử nghiệm dành cho bản đang kiểm tra.
+
+2. GIỚI THIỆU BOT
+- Bot là nhân vật do game điều khiển. Bot tự luyện cấp, nhặt đồ, đổi
+  trang bị, mua bán và tham gia hoạt động tùy thiết lập của chủ máy.
+- Có thể ghé sạp, nhắn riêng để thương lượng, rủ solo hoặc lập tổ đội
+  với bot. Kiểm tra vật phẩm và giá trước khi xác nhận giao dịch.
+- Bật/tắt bot và chỉnh số bot online ngay trong launcher.
+
+3. ĐIỀU CHỈNH SERVER BẰNG VOTAM-SERVERTOOL
+- Chỉnh EXP, tiền rơi, hồi sinh quái, EXP luyện kỹ năng, tỷ lệ rơi
+  đồ xanh, may mắn và số lượt Sát Thủ/Dã Tẩu mỗi ngày.
+- Chọn hoạt động cho bot như Liên Đấu, Công Thành, săn Nhím, săn boss,
+  Phong Lăng Độ hoặc săn Sát Thủ. Có thể bật sự kiện và chỉnh tỷ lệ rơi hộp.
+- Tắt server an toàn trước khi chỉnh. Bấm “Sao lưu và lưu tất cả”,
+  rồi bật server lại để áp dụng.
+
+
+4. LỊCH HOẠT ĐỘNG NHANH
+Hoạt động          | Thời gian / cách mở
+-------------------|---------------------------------------------------
+Liên đấu           | Giờ chẵn: 00h, 02h, 04h ... 22h; báo danh 1 phút.
+Phong Lăng Độ      | Giờ chẵn, phút 15: 00h15, 02h15 ... 22h15.
+                   | Báo danh 2 phút.
+Vượt Ải            | Các giờ lẻ; theo thông báo mở hoạt động.
+Tống Kim           | Mở qua NPC tại khu báo danh, không chờ lịch cố định.
+Công thành         | Báo danh 20h25; chiến đấu 20h30–21h00.
+Quả Huy Hoàng      | Theo Cẩm nang: 12h00–12h30.
+Boss Tiểu Hoàng Kim| Mỗi giờ vào phút 10.
+Boss Đại Hoàng Kim | 00h30, 03h30, 06h30, 09h30, 12h30, 15h30,
+                   | 18h30 và 21h30.
+Nhím Béo Phì       | Giờ chẵn, phút 40 (00h40, 02h40 ... 22h40).
+Vận tiêu, Dã Tẩu,
+nhiệm vụ sát thủ   | Gặp NPC tương ứng để nhận; kiểm tra điều kiện tại NPC.
+
+5. LIÊN ĐẤU
+Điều kiện chính:
+- Cấp 80 trở lên, đã gia nhập môn phái.
+- Có chiến đội Liên đấu được tạo qua NPC.
+- Còn lượt theo bảng thành tích và quy định NPC.
+
+Cách tham gia:
+1) Gặp Sứ giả Liên đấu tại thành. Ở Phượng Tường, vị trí tham khảo
+   khoảng 209/201, gần khu Công Thành Quan.
+2) Vào hội trường; gặp Quan viên hội trường để báo danh.
+3) Báo danh trong 60 giây tính từ lúc mở đợt.
+4) Chờ ghép cặp. Sau ghép cặp có 10 giây chuẩn bị; trận tối đa 8 phút.
+
+Lưu ý:
+- Có tổng cộng 8 chỗ ở bốn sân; mặc định bot chiếm tối đa 6 suất.
+- Nếu hết chỗ hoặc không ghép được đối thủ, chờ đợt tiếp theo.
+- Bản Lua hiện tại cho mang thuốc khi báo danh; nếu NPC thực tế báo
+  điều kiện khác, ghi lại thông báo để chủ game kiểm tra bản đã nạp.
+- Theo dõi thông báo kết quả, nhận thưởng theo NPC/bảng thành tích.
+
+6. PHONG LĂNG ĐỘ
+- Yêu cầu cấp 80 và vé tham gia.
+- Gặp Thuyền phu tại bến Long Môn Trấn.
+- Đợt mở ở giờ chẵn, phút 15; thời gian báo danh 2 phút.
+- Hai phe tranh hàng. Người có bang tham gia theo phe bang;
+  người chưa có bang được ghép phe khách.
+- Thu thập hàng rồi giao tại NPC phe mình để ghi điểm.
+- Thủ lĩnh có hàng quý; bảo vệ người mang hàng và phối hợp đồng đội.
+- Theo cấu hình hiện tại: chiến đấu 10 phút, tối đa 12 người mỗi phe.
+- Theo dõi NPC và thông báo để biết kết quả, cách nhận thưởng.
+
+7. VƯỢT ẢI
+- Theo lịch các giờ lẻ và thông báo trong game.
+- Gặp Nhiếp Thí Trần để xem điều kiện, lập tổ đội và vào hoạt động.
+- Nội dung gồm 28 quan ải. Phối hợp đánh quái và hoàn thành yêu cầu
+  của từng quan; không tự rời đội hoặc rời bản đồ giữa lượt.
+- Chuẩn bị thuốc, độ bền và hành trang trước khi bắt đầu.
+- Cấp, số thành viên và lượt tham gia cụ thể xem tại NPC.
+
+8. TỐNG KIM
+1) Đến khu Báo Danh Tống Kim qua Chu Tiên Trấn hoặc Tương Dương.
+2) Gặp NPC Võ Tâm/Vô Tâm theo tên hiển thị ở khu báo danh.
+3) Chọn mở/tham gia trận và phe theo menu NPC.
+4) Diệt quái, hạ tướng địch và thực hiện mục tiêu để tích điểm.
+5) Kiểm tra điểm, kết quả và nhận phần thưởng theo NPC.
+
+- Cẩm nang hiện mô tả mở qua NPC, không phải tự động theo giờ cố định.
+- Phần thưởng có các nhóm EXP, điểm cống hiến và Rương Tống Kim;
+  số lượng thực tế theo kết quả và quy định NPC.
+
+9. VẬN TIÊU
+- Nhận tiêu tại Tiêu Đầu, Long Môn Trấn, khoảng 250/280.
+- Áp tải tiêu xa đến Thành Đô Tiêu Sứ tại Thanh Thành Sơn,
+  khoảng 195/219.
+- Bảo vệ tiêu xa trước Sơn Tặc và các nguy cơ trên đường.
+- Đến đúng điểm giao, tương tác NPC để hoàn tất; kiểm tra thông báo
+  hoàn thành trước khi rời đi.
+- Nhóm phần thưởng: EXP, tiền và Rương Vận Tiêu theo lượt hợp lệ.
+
+10. NHIỆM VỤ SÁT THỦ
+- Gặp Nhiếp Thí Trần để nhận nhiệm vụ.
+- Nhóm nhiệm vụ theo cấp nhân vật:
+  + Cấp 60–69: nhóm sát thủ 6x, Hoành Sơn.
+  + Cấp 70–79: nhóm sát thủ 7x, Lão Hổ Động.
+  + Cấp 80–89: nhóm sát thủ 8x, Sa Mạc Địa Biểu.
+  + Từ cấp 90: nhóm sát thủ 9x.
+- Đọc đúng tên mục tiêu và bản đồ NPC giao; giết đúng boss nhiệm vụ.
+- Mang tiền trong hành trang để trả phí nhận nhiệm vụ/di chuyển.
+- Kiểm tra trạng thái nhiệm vụ, phần thưởng và lượt còn lại tại NPC.
+- Hệ của boss có thể thay đổi mỗi lần xuất hiện; chuẩn bị kháng và
+  cách đánh phù hợp, không mặc định boss luôn cùng một hệ.
+
+11. BOSS TIỂU VÀ ĐẠI HOÀNG KIM
+Tiểu Hoàng Kim:
+- Xuất hiện mỗi giờ vào phút 10.
+- Theo dõi thông báo để tới đúng bản đồ xuất hiện.
+
+Đại Hoàng Kim:
+- Xuất hiện 3 giờ một lần, vào các mốc phút 30 trong bảng lịch.
+- Mạnh hơn Tiểu Hoàng Kim và chủ động đánh người chơi.
+- Các địa điểm được Cẩm nang liệt kê:
+  + Huyền Giác: Phục Ngưu Sơn.
+  + Mạnh Thương Lương: Điểm Thương Sơn.
+  + Đổng Cừu: Khởi Phong Đà.
+  + Yên Hiểu Trái: Phượng Tường.
+  + Hắc Diện Ma Quân: Trường Giang.
+  + Lam Phi Long: Thanh Khê Động.
+- Nên đi cùng tổ đội, chuẩn bị thuốc và kháng; chú ý các đội khác.
+- Vật phẩm rơi có thể gồm trang bị, đồ phổ và sách theo bảng thưởng;
+  không phải mỗi lần hạ boss đều bảo đảm nhận mọi loại vật phẩm.
+
+12. BANG HỘI VÀ CÔNG THÀNH
+Gia nhập bang:
+- Gặp NPC Quản lý Bang Hội( phượng tường nha môn), chọn menu xin vào bang.(xuất sư trước)
+- Ba bang bot: Tiếu Ngạo, Vô Song, Tụ Nghĩa.
+- Đóng giao dịch và rời tổ đội nếu NPC yêu cầu.
+- Chỉ tính là đã vào bang khi có xác nhận từ hệ thống bang hội.
+- khi đã vào bang đủ 30 điểm lãnh đạo , chat kênh bang : xin lam bang chu ( thì bot sẽ nhường chức bang chủ)
+Công thành:
+1) Có mặt trước 20h25, gặp NPC quản lý/báo danh công thành.
+2) Thuộc bang tham chiến, đáp ứng điều kiện của NPC.
+3) Báo danh 20h25–20h30; chiến đấu 20h30–21h00.
+4) Phe công phá cổng rồi đánh/chiếm long trụ; phe thủ bảo vệ thành.
+5) Theo dõi thông báo thắng thua và nhận quyền lợi theo kết quả.
+
+- Khi có 50 bot: giới hạn cấu hình 15 người mỗi phe.
+- Khi có 100 bot: giới hạn cấu hình 20 người mỗi phe.
+- Người chơi được ưu tiên chỗ trong thời gian báo danh.
+
+Lệnh bang dành cho bang chủ được hệ thống xác nhận:
+  tap hop | theo toi | tan cong | phong thu | train | tu do
+- Gõ không dấu trong kênh bang.
+- Tập hợp/theo cần bot nhìn thấy bang chủ trong cùng bản đồ;
+  không phải lệnh dịch chuyển xuyên bản đồ.
+
+13. DÃ TẨU
+- Gặp NPC Dã Tẩu để nhận và theo dõi nhiệm vụ.
+- Đọc đầy đủ tên món, cấp và yêu cầu trước khi mua hoặc nộp.
+- Hai món cùng tên có thể khác cấp/thuộc tính nên chưa chắc thay nhau.
+- Nếu NPC từ chối, đọc thông báo món cần và món đang đưa.
+- Giữ lại ảnh yêu cầu nhiệm vụ và ảnh món đồ khi báo lỗi.
+
+14. MUA BÁN VỚI BOT
+Mua ở sạp:
+- Mở sạp bot, chọn đúng món, kiểm tra thuộc tính và giá rồi xác nhận.
+- Tiền mua phải ở hành trang; chừa đủ ô trống cho món nhận.
+- Sạp có thời hạn. Nếu bot đã đóng sạp, đóng bảng cũ và tìm sạp mới.
+
+Thương lượng trực tiếp:
+- Đọc kỹ món bot rao và giá; nhắn riêng cho đúng bot để thương lượng.
+- Chỉ chốt khi đã thống nhất món và số tiền.
+- Khi bot mua của bạn: rao đúng món bằng liên kết vật phẩm, chốt giá,
+  chờ bot chuẩn bị tiền rồi đặt đúng một món vào ô giao dịch.
+- Khi bot bán cho bạn: kiểm tra món bot đặt và số tiền trước khi khóa.
+- Chỉ coi giao dịch hoàn tất khi món và tiền đã được hệ thống chuyển.
+- Nếu đứng chờ, không hoàn tất hoặc giao sai: chụp cả khung giao dịch,
+  tên bot, món đồ và giờ xảy ra để chủ game kiểm tra.
+- Bản đang phát triển còn có các báo cáo mua bán cần kiểm chứng;
+  không coi lời chốt trong chat là đã giao dịch thành công.
+
+15. SOLO VÀ TỔ ĐỘI VỚI BOT
+- Solo cần có lời mời và đồng thuận; xem tin nhắn riêng của bot.
+- Bot có thể từ chối khi đang bận, không đủ điều kiện hoặc sai khu vực.
+- Tính năng chủ động rủ solo đang được bật trong đợt053; chỉ có hiệu
+  lực khi máy đã nạp đúng bản và cấu hình tương ứng.
+- Nhánh hiện tại hỗ trợ tổ đội tối đa 10 người.
+- Kiểm tra danh sách thành viên và trạng thái theo đội trong game;
+  việc cùng bang không tự động có nghĩa là cùng tổ đội.
+
+16. LƯU DỮ LIỆU VÀ BÁO LỖI
+- Thoát nhân vật bình thường. Khi kết thúc chơi, dùng Tắt server trên
+  launcher để hệ thống lưu; chờ báo đã dừng rồi mới tắt máy.
+- Không xóa database hoặc thư mục ví Xu để chữa lỗi hoạt động.
+- Sao lưu đầy đủ dữ liệu khi chuyển máy.
+- Khi báo lỗi, gửi: phiên bản, tên nhân vật/bot, hoạt động, thời điểm,
+  thao tác ngay trước lỗi và ảnh thông báo.
+- Lỗi khởi động: xem HUONG_DAN_SUA_LOI.txt và gửi Logs/launcher.log.
+
+17. NHÍM BÉO PHÌ
+- Nhím xuất hiện vào phút 40 của giờ chẵn và tồn tại 15 phút theo
+  cấu hình hiện tại. Xem thông báo để tới đúng bản đồ.
+- Có thể đi cùng tổ đội. Sau khi hạ Nhím, kiểm tra vật phẩm và tiền rơi
+  dưới đất. Bot có thể tham gia săn nếu chủ máy bật trong ServerTool.
+
+18. BẬT SỰ KIỆN VÀ LÊN BẢN ĐỒ SỰ KIỆN
+1) Chủ máy dùng launcher tắt server an toàn. Mở VoTam-ServerTool,
+   chọn sự kiện và chỉnh tỷ lệ rơi Hộp sự kiện nếu cần.
+2) Bấm “Sao lưu và lưu tất cả”, rồi bật server lại.
+3) Trong game, gặp Võ Lâm Truyền Nhân và chọn lên bản đồ sự kiện
+   để đến Minh Nguyệt Trấn.
+4) Gặp NPC của sự kiện đang mở để xem nguyên liệu, cách đổi và thưởng.
+   Khi sự kiện chưa bật, NPC chỉ chào.
+
+Ghi chú:
+Hướng dẫn tổng hợp từ Cẩm nang, cấu hình và script hiện tại. Một số
+máy share có thể chưa nạp đủ các sửa053; ưu tiên điều kiện và kết quả
+được NPC/server xác nhận. Nội dung này không thay thế việc kiểm thử
+toàn bộ hoạt động trong game.

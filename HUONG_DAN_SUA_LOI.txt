@@ -1,0 +1,65 @@
+﻿HƯỚNG DẪN TỰ SỬA LỖI — Võ Lâm Offline mod by Vo Tam
+(Cập nhật 01/11/2026. Dùng cho Windows 10 và Windows 11.)
+
+Trước khi làm gì, hãy thử theo thứ tự: tắt launcher -> mở lại launcher -> bấm Bật Server và ĐỢI.
+Sau khi mất điện hoặc văng game, lần mở đầu tiên có thể mất 1-5 phút. Launcher sẽ hiện "Đang mở / phục hồi Database". Đừng tắt giữa chừng.
+
+==================================================================
+1. Cửa sổ "Key chia sẻ miễn phí" báo: The data is invalid
+==================================================================
+Nguyên nhân: máy mất điện hoặc game văng đúng lúc launcher đang ghi file nhớ giờ của key, làm file này hỏng. Key của bạn KHÔNG hỏng.
+- Launcher từ bản 049 trở đi tự sửa lỗi này: chỉ cần đóng cửa sổ key, tắt launcher rồi mở lại.
+- Nếu đang dùng launcher cũ hơn: bấm nút Cập Nhật để lên bản mới. Hoặc chạy công cụ hỗ trợ Chay_SuaCacheKey.cmd (xin chủ game), rồi mở lại launcher.
+- Không cần xin key mới. Không chép file key từ máy khác.
+- Nếu báo "Đồng hồ máy bị lùi": chỉnh đúng ngày giờ Windows (Settings > Time & language > Set time automatically), rồi mở lại.
+
+==================================================================
+2. Báo lỗi "Khởi động cổng 26401 quá thời gian" hoặc "Database (Goddess) chưa sẵn sàng"
+==================================================================
+Nguyên nhân hay gặp: Database đang tự phục hồi sau khi tắt đột ngột, hoặc phần mềm diệt virus quét chậm, hoặc còn một bản game khác đang chạy.
+Làm lần lượt:
+ a) Đợi 1-2 phút rồi bấm Bật Server lại. Launcher mới đợi tối đa 5 phút.
+ b) Mở Task Manager (Ctrl+Shift+Esc) > tab Details. Nếu thấy Goddess.exe, Bishop.exe, S3Relay.exe hoặc GameServer.exe còn chạy mà launcher đã tắt: chuột phải > End task từng cái, rồi mở lại launcher.
+ c) Không mở cùng lúc 2 thư mục game (ví dụ một bản ở ổ D và một bản ở ổ E), vì hai bản dùng chung cổng.
+ d) Thêm thư mục game vào danh sách loại trừ của Windows Defender:
+    Windows Security > Virus & threat protection > Manage settings > Exclusions > Add an exclusion > Folder > chọn thư mục game.
+    Phần mềm diệt virus khác (Avast, Kaspersky...) cũng làm tương tự.
+ e) Đặt thư mục game ở ổ thường (ví dụ D:\VoLamOffline). KHÔNG đặt trong Program Files, OneDrive, Desktop hoặc thư mục đồng bộ đám mây.
+ f) Windows 11: Windows Security > Virus & threat protection > Ransomware protection > "Controlled folder access" nếu đang On sẽ chặn Database ghi dữ liệu -> tắt, hoặc bấm "Allow an app through Controlled folder access" và thêm Server\Goddess.exe, Server\GameServer.exe, Server\Bishop.exe.
+    Xem thêm Windows Security > Protection history: nếu có dòng chặn file trong thư mục game thì chọn Allow.
+ g) Launcher từ bản 051 báo "Database (Goddess) đang hiện thông báo lỗi" kèm nội dung: chụp màn hình gửi chủ game.
+ h) Nếu vẫn lỗi: gửi chủ game file Logs\launcher.log trong thư mục game.
+
+==================================================================
+3. Bấm "Vào Game" báo: The operation was canceled by the user
+==================================================================
+Nguyên nhân: Windows hỏi quyền quản trị (cửa sổ UAC) cho Game.exe và đã bị bấm No.
+- Bấm Vào Game lại, khi Windows hỏi thì chọn Yes.
+- Muốn Windows không hỏi nữa: chuột phải Client\Game.exe > Properties > Compatibility. Nếu có dấu tick ở "Run this program as an administrator" thì bỏ tick, bấm OK.
+  KHÔNG tự tick các ô màu/độ phân giải, vì launcher đã tự cài phần đó.
+
+==================================================================
+4. Game hoặc launcher không mở, file .exe bị mất sau khi giải nén/cập nhật
+==================================================================
+- Windows Defender có thể xóa nhầm file game. Thêm thư mục game vào Exclusions (xem mục 2d), rồi giải nén lại hoặc bấm Cập Nhật lại.
+- Windows 11 có "Smart App Control" chặn file chưa ký số: Windows Security > App & browser control > Smart App Control. Nếu đang On và chặn game, chuyển sang Off.
+- Khi Windows hiện "Windows protected your PC": bấm More info > Run anyway.
+- Máy cần .NET Framework 4.x (Windows 10/11 có sẵn). Nếu launcher không mở được, cài "Microsoft .NET Framework 4.8" từ trang Microsoft.
+
+==================================================================
+5. Log báo "Map Loader Failed" hoặc thiếu file
+==================================================================
+- Bộ cài bị giải nén thiếu. Giải nén lại toàn bộ gói vào thư mục game, chọn Replace all (ghi đè). Nhân vật, tài khoản, Xu vẫn giữ nguyên.
+- Không giải nén vào đường dẫn quá dài hoặc có ký tự lạ. Nên dùng D:\VoLamOffline.
+
+==================================================================
+6. Tắt server báo "Bot chưa xác nhận lưu an toàn; server được giữ chạy"
+==================================================================
+- Đây là bảo vệ dữ liệu, không phải lỗi. Đợi 10-20 giây rồi bấm Tắt Server lại.
+- Không tắt máy hoặc rút điện khi server đang chạy. Hãy bấm Tắt Server trong launcher trước.
+
+==================================================================
+Khi cần nhờ hỗ trợ
+==================================================================
+Gửi chủ game: ảnh chụp thông báo lỗi + file Logs\launcher.log + phiên bản Windows (Settings > System > About).
+Không gửi file key, mật khẩu tài khoản, thư mục database hay ví Xu cho người lạ.
